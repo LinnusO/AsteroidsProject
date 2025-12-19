@@ -1,9 +1,6 @@
-#include <SFML/graphics.hpp>
 #include "Gamehandler.h"
-#include "Renderwindow.h"
-#include "Player.h"
-#include "Bullet.h"
-#include "Asteroid.h"
+#include "Collisionmanager.h"
+
 #include <iostream>
 #include <algorithm>
 

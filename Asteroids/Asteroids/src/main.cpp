@@ -1,6 +1,3 @@
-#include <iostream>
-#include "SFML/graphics.hpp"
-#include "Renderwindow.h"
 #include "Gamehandler.h"
 
 

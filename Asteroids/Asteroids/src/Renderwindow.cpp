@@ -1,6 +1,4 @@
 #include "Renderwindow.h"
-#include "SFML/graphics.hpp"
-
 
 Renderwindow::Renderwindow()
 	: window(sf::VideoMode({ WIDTH,HEIGHT }), "Asteroids", sf::State::Windowed)

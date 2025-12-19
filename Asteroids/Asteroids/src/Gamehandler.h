@@ -1,11 +1,10 @@
 #pragma once
 
-#include <SFML/graphics.hpp>
 #include "Renderwindow.h"
 #include "Player.h"
 #include "Bullet.h"
 #include "Asteroid.h"
-#include "Collisionmanager.h"
+
 #include <vector>
 
 class Gamehandler

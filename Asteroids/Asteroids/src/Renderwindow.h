@@ -1,9 +1,8 @@
 #pragma once
 
-#include <SFML/graphics.hpp>
+#include <SFML/Graphics/RenderWindow.hpp>
+
 #include <string>
-
-
 
 class Renderwindow
 {
